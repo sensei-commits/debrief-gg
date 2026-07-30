@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Debrief GG</title>
+    <link rel="stylesheet" href="../../../css/companion.css" />
+  </head>
+  <body>
+    <div id="panel">
+      <header id="drag">
+        <div id="mark"></div>
+        <div id="identity">
+          <div id="name">Recall</div>
+          <div id="tagline">Someone to talk to after a bad one.</div>
+        </div>
+        <button class="iconbtn" id="close" title="Close">×</button>
+      </header>
+
+      <div id="thread"></div>
+
+      <div id="closer">
+        <div id="closer-text"></div>
+        <div class="choices">
+          <button class="choice" data-choice="again">Queue again</button>
+          <button class="choice" data-choice="done">Done for now</button>
+        </div>
+      </div>
+
+      <div id="composer">
+        <textarea
+          id="input"
+          rows="1"
+          placeholder="Say it however it comes out."
+          maxlength="1200"
+        ></textarea>
+        <div id="error"></div>
+        <div id="footer">
+          <div id="disclaimer">
+            Peer support, not therapy or mental health treatment.
+          </div>
+          <button id="send" disabled>Send</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="companion.js"></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Debrief GG — sim harness</title>
+    <style>
+      :root { --line: #242a33; --muted: #8b94a2; --accent: #7fa89e; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; min-height: 100vh; display: flex; gap: 28px; padding: 28px;
+        background: #0e1114; color: #dfe4ea;
+        font-family: "Segoe UI", system-ui, sans-serif; font-size: 14px;
+      }
+      aside { width: 300px; flex: 0 0 auto; }
+      h1 { margin: 0 0 4px; font-size: 15px; }
+      p.lead { margin: 0 0 20px; color: var(--muted); line-height: 1.6; font-size: 12.5px; }
+      button {
+        display: block; width: 100%; margin-bottom: 8px; padding: 11px 13px;
+        text-align: left; font-family: inherit; font-size: 12.5px; color: #dfe4ea;
+        background: #171b21; border: 1px solid var(--line); border-radius: 9px; cursor: pointer;
+      }
+      button:hover { border-color: var(--accent); }
+      button .hint { display: block; margin-top: 3px; font-size: 11px; color: #5d6674; }
+      .stage {
+        flex: 1 1 auto; display: flex; align-items: flex-start; justify-content: center;
+        padding-top: 8px;
+      }
+      iframe {
+        width: 400px; height: 600px; border: 0; border-radius: 12px;
+        box-shadow: 0 18px 48px rgba(0,0,0,0.6);
+      }
+      .note {
+        margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line);
+        font-size: 11.5px; line-height: 1.6; color: #5d6674;
+      }
+      code { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <aside>
+      <h1>Sim harness</h1>
+      <p class="lead">
+        Drives the companion window with fabricated match context, so the whole
+        conversation flow can be worked on without League running.
+      </p>
+
+      <button data-scenario="defeat">
+        Standard loss
+        <span class="hint">28 min, ranked solo, 3/7/4</span>
+      </button>
+      <button data-scenario="streak">
+        Third loss in a row
+        <span class="hint">triggers the streak opener</span>
+      </button>
+      <button data-scenario="stomp">
+        Stomped
+        <span class="hint">16 min, 0/9/1</span>
+      </button>
+      <button data-scenario="close">
+        Close loss
+        <span class="hint">41 min, played well, still lost</span>
+      </button>
+      <button data-scenario="manual">
+        Manual flag
+        <span class="hint">no match data at all</span>
+      </button>
+
+      <div class="note">
+        Start the relay first:<br />
+        <code>npm run server:stub</code><br /><br />
+        The stub provider costs nothing and needs no API key. Swap to DeepSeek
+        with <code>npm run server</code> once <code>DEEPSEEK_API_KEY</code> is set.
+      </div>
+    </aside>
+
+    <div class="stage"><iframe id="stage" title="companion"></iframe></div>
+
+    <script type="module">
+      const SCENARIOS = {
+        defeat: {
+          trigger: 'auto', outcome: 'defeat', queueId: 420, queueLabel: 'Ranked Solo/Duo',
+          gameDurationSeconds: 28 * 60, kills: 3, deaths: 7, assists: 4,
+          lossStreak: 1, sessionGames: 1
+        },
+        streak: {
+          trigger: 'auto', outcome: 'defeat', queueId: 420, queueLabel: 'Ranked Solo/Duo',
+          gameDurationSeconds: 25 * 60, kills: 2, deaths: 8, assists: 3,
+          lossStreak: 3, sessionGames: 6
+        },
+        stomp: {
+          trigger: 'auto', outcome: 'defeat', queueId: 420, queueLabel: 'Ranked Solo/Duo',
+          gameDurationSeconds: 16 * 60, kills: 0, deaths: 9, assists: 1,
+          lossStreak: 1, sessionGames: 2
+        },
+        close: {
+          trigger: 'auto', outcome: 'defeat', queueId: 420, queueLabel: 'Ranked Solo/Duo',
+          gameDurationSeconds: 41 * 60, kills: 9, deaths: 4, assists: 11,
+          lossStreak: 1, sessionGames: 3
+        },
+        manual: { trigger: 'manual', outcome: null, lossStreak: 0, sessionGames: 0 }
+      };
+
+      function load(name) {
+        const context = btoa(JSON.stringify(SCENARIOS[name]));
+        document.getElementById('stage').src =
+          `../js/windows/companion/companion.html?sim=1&context=${encodeURIComponent(context)}`;
+      }
+
+      document.querySelectorAll('button[data-scenario]').forEach((button) => {
+        button.addEventListener('click', () => load(button.dataset.scenario));
+      });
+
+      load('defeat');
+    </script>
+  </body>
+</html>

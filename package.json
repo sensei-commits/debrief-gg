@@ -1,0 +1,17 @@
+{
+  "name": "debrief-gg",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Debrief GG - a judgment-free companion for League of Legends players between matches.",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "server": "node --env-file-if-exists=server/.env server/src/index.js",
+    "server:stub": "node --env-file-if-exists=server/.env server/src/stub-server.js",
+    "sim": "node app/sim/serve.js",
+    "icons": "node tools/make-icons.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

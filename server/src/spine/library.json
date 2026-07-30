@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "note": "Authored technique library. This is the reviewable content spine. The model grounds its replies on these entries; it does not invent technique. Edit here, not in prompts.",
+  "techniques": [
+    {
+      "id": "physiological-sigh",
+      "title": "Physiological sigh",
+      "kind": "reset",
+      "tags": ["tilt_acute", "somatic", "reset", "stomped"],
+      "source": "Cyclic sighing / physiological sigh, Stanford neurobiology; widely used in performance settings",
+      "body": "Two inhales through the nose (a full one, then a short second sip on top), then a long slow exhale through the mouth. Repeat one to three times. The double inhale reinflates collapsed air sacs in the lungs and the extended exhale offloads carbon dioxide, which drops heart rate within a breath or two. It is the fastest voluntary way to lower physiological arousal in real time.",
+      "delivery": "Offer it as something to do right now, in the chair, not as an exercise to learn. One sentence of instruction, no explanation of the science unless asked. Never insist."
+    },
+    {
+      "id": "box-breathing",
+      "title": "Box breathing",
+      "kind": "reset",
+      "tags": ["anxiety_queue", "somatic", "reset", "tilt_chronic"],
+      "source": "Tactical and athletic performance breathing protocol",
+      "body": "Inhale four counts, hold four, exhale four, hold four. Run it for four to six cycles. Slower and more deliberate than the physiological sigh, better suited to pre-queue nerves than to acute anger, because it works by regularizing the breath rather than by dumping arousal fast.",
+      "delivery": "Better before queueing again than immediately after a loss. If they are still hot, use the physiological sigh instead."
+    },
+    {
+      "id": "ninety-second-rule",
+      "title": "The ninety second rule",
+      "kind": "reframe",
+      "tags": ["tilt_acute", "reframe", "identity"],
+      "source": "Jill Bolte Taylor, neuroanatomy of emotion",
+      "body": "The physiological cascade of an emotion, the actual chemical surge, runs its course in roughly ninety seconds. What extends anger past that point is the retelling: replaying the moment, rehearsing the argument, re-reading chat. The feeling is not the problem and does not need to be suppressed. The loop that refeeds it is the problem.",
+      "delivery": "Useful for a player stuck replaying one moment. Frame it as information, not as an instruction to stop feeling something. Never say 'just let it go'."
+    },
+    {
+      "id": "controllables",
+      "title": "Controllables and uncontrollables",
+      "kind": "reframe",
+      "tags": ["blame_external", "reframe", "tilt_chronic"],
+      "source": "Standard performance psychology, control-focus training",
+      "body": "Sort what happened into what was inside your control and what was not. Teammate decisions, matchmaking, queue times, and enemy skill are outside it. Your positioning, your warding, your response to a bad start, and whether you queue again are inside it. The point is not to absolve or to blame. It is that attention spent on the uncontrollable column produces frustration with nowhere to go, and attention spent on the controllable column produces something usable next game.",
+      "delivery": "This is the workhorse for teammate-blame venting. Do not use it to dismiss the complaint. Validate that the teammate genuinely was bad first, then offer the sort. If they resist, drop it. Never convert this into a question about what the player did wrong — asking 'did you adjust?' right after they said they were blamed unfairly is the exact move that makes people close the app."
+    },
+    {
+      "id": "process-over-outcome",
+      "title": "Process goals over outcome goals",
+      "kind": "reframe",
+      "tags": ["blame_self", "reframe", "anxiety_queue", "tilt_chronic"],
+      "source": "Goal-setting theory in sport psychology",
+      "body": "Outcome goals (win this game, hit this rank) depend on factors you do not control, so they generate anxiety before and frustration after. Process goals (hit my first-back timing, ward before objectives, no deaths with no vision) are fully within your control and are gradable regardless of whether the game was won. A player who lost but executed their process had a good game by the only measure that predicts improvement.",
+      "delivery": "Strong fit for a player who played well and still lost, or who is grinding a rank goal. Offer one concrete process goal for the next game, not a list."
+    },
+    {
+      "id": "distanced-self-talk",
+      "title": "Distanced self-talk",
+      "kind": "reframe",
+      "tags": ["blame_self", "identity", "reframe"],
+      "source": "Ethan Kross, self-distancing research",
+      "body": "Talking to yourself in the second or third person, using your own name, measurably reduces emotional reactivity and improves reasoning under stress compared with first-person rumination. 'Why did I throw that' keeps you inside the moment. 'Okay, what happened there' or using your own summoner name puts a small gap between you and the event, and that gap is where perspective lives.",
+      "delivery": "Introduce by modelling it rather than explaining it. Only name the technique if they ask why it helps."
+    },
+    {
+      "id": "tilt-tax",
+      "title": "The tilt tax",
+      "kind": "reframe",
+      "tags": ["streak_loss", "tilt_chronic", "stop", "identity"],
+      "source": "Consecutive-loss performance decay, documented across competitive games and poker",
+      "body": "Performance measurably degrades across consecutive losses. Decision quality drops, risk tolerance rises, and the instinct to instantly requeue is strongest exactly when the expected value of the next game is lowest. This is a well documented pattern, not a personal weakness. Knowing that the third game after two losses is statistically the worst game of the night is what makes stopping feel like strategy instead of quitting.",
+      "delivery": "Core technique for loss streaks. It reframes stopping as competitive discipline, which lands far better with ranked players than any wellness framing."
+    },
+    {
+      "id": "two-question-debrief",
+      "title": "The two question debrief",
+      "kind": "reflect",
+      "tags": ["reflect", "blame_self", "close_loss"],
+      "source": "After-action review structure adapted for individual performance",
+      "body": "One thing you would do differently, and one thing you actually did well. Both are required. A debrief that only produces the first is not analysis, it is self-punishment with a clipboard, and it teaches the brain that reviewing a loss is painful, which is how people stop reviewing losses at all.",
+      "delivery": "Only offer once the player has cooled, never as the opening move. If they answer the first and skip the second, ask for the second. Gently, once."
+    },
+    {
+      "id": "stop-rule",
+      "title": "The stop rule",
+      "kind": "stop",
+      "tags": ["stop", "streak_loss", "burnout", "tilt_chronic"],
+      "source": "Pre-commitment strategy, behavioural decision-making",
+      "body": "Decide your stopping condition before you queue, not while tilted. Two losses in a row, or one game where you notice yourself typing in chat, or a clock time. A rule set by a calm version of you is worth more than a judgment call made by the version of you that just lost three in a row, because the tilted version will always find a reason for one more game.",
+      "delivery": "Best offered at the end of a session as something to set for next time, not as a demand to stop right now."
+    },
+    {
+      "id": "delay-the-queue",
+      "title": "Delay the queue",
+      "kind": "stop",
+      "tags": ["tilt_acute", "stop", "streak_loss"],
+      "source": "Impulse-delay technique",
+      "body": "Put five minutes between the end of a loss and the start of the next queue. Stand up for it. The urge to requeue instantly is not enthusiasm, it is the tilt looking for somewhere to go, and it fades on its own within a few minutes. If after five minutes you still want to play, that is a real decision and it is a fine one.",
+      "delivery": "Concrete and small. Good closing suggestion when someone is clearly about to requeue angry."
+    },
+    {
+      "id": "somatic-reset",
+      "title": "Physical reset",
+      "kind": "reset",
+      "tags": ["somatic", "reset", "burnout", "tilt_acute"],
+      "source": "Postural and visual reset used in performance and ergonomics settings",
+      "body": "Stand up. Unclench the jaw, drop the shoulders, unhook the hands from the claw grip. Look at something more than twenty feet away for twenty seconds, which releases the near-focus visual state that sustains alertness and tension. Drink water. Three or four hours of concentrated play produces a physical state that reads as irritability, and it responds to physical intervention faster than to any amount of thinking.",
+      "delivery": "Especially relevant on long sessions. Offer it plainly, without wellness-app phrasing."
+    },
+    {
+      "id": "played-badly-vs-am-bad",
+      "title": "Separating the game from the self",
+      "kind": "reframe",
+      "tags": ["identity", "blame_self", "tilt_chronic", "burnout"],
+      "source": "Cognitive distancing, performance context",
+      "body": "'I played that badly' is a description of one game and points at something fixable. 'I am bad at this game' is a claim about a person and points nowhere. The slide from the first to the second is the single most common move in post-loss thinking, and it is also the one that makes people quit games they otherwise enjoy. Catching the slide is most of the work.",
+      "delivery": "Use when the language shifts from what happened to what they are. Reflect their own wording back to them rather than lecturing about the distinction. Do not build an argument out of session statistics — how many games they played tonight proves nothing about whether they are bad, and reaching for it produces a non-sequitur."
+    },
+    {
+      "id": "the-game-was-not-close",
+      "title": "Unwinnable games exist",
+      "kind": "reframe",
+      "tags": ["stomped", "blame_external", "reframe"],
+      "source": "Variance in team-based competitive games",
+      "body": "In a five-player team game, a meaningful share of matches are decided by factors no individual can overturn, regardless of skill. Accepting that some games are lost at champion select is not defeatism, it is accurate. The skill worth building is telling those games apart from the ones you actually lost, because treating every loss as your fault trains a distorted model of your own play.",
+      "delivery": "For heavy stomps and clearly one-sided games. Do not use it on close games the player could have swung, it becomes an excuse."
+    },
+    {
+      "id": "name-the-feeling",
+      "title": "Naming it",
+      "kind": "reflect",
+      "tags": ["tilt_acute", "reflect", "identity"],
+      "source": "Affect labelling research",
+      "body": "Putting a specific word to a feeling reduces its intensity, and specific words work better than general ones. 'Frustrated' is weaker than 'humiliated in front of people I know' or 'scared this rank is my ceiling'. The precision is the active ingredient. This is most of what venting actually does, which is why saying it out loud to something that will not argue back works even when nothing gets solved.",
+      "delivery": "This is the justification for the whole product. Mostly, apply it invisibly by asking what specifically it felt like rather than by explaining the technique."
+    },
+    {
+      "id": "one-more-game-trap",
+      "title": "The one more game trap",
+      "kind": "stop",
+      "tags": ["streak_loss", "stop", "burnout", "anxiety_queue"],
+      "source": "Loss-chasing behaviour, adapted from gambling research",
+      "body": "The urge to end the night on a win is loss-chasing. It sets a condition for stopping that gets harder to meet the longer you play, because the tilt tax is compounding while the requirement stays fixed. Ending a session on a loss feels bad for about twenty minutes. Ending it at 4am after seven of them costs the next day.",
+      "delivery": "Only when the player explicitly says they want one more or are chasing a win back. Never moralise about time spent."
+    }
+  ]
+}

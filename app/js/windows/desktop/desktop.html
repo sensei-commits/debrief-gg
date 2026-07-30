@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Debrief GG</title>
+    <link rel="stylesheet" href="../../../css/desktop.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Debrief GG <span class="sub">with Recall</span></h1>
+      <button class="ghost" id="minimize">Minimize</button>
+      <button class="ghost" id="quit">Close</button>
+    </header>
+
+    <main>
+      <div class="card">
+        <h2>Right now</h2>
+        <p id="ready">
+          Recall opens on its own after a loss. You can also start whenever you
+          want — a game that felt bad counts even if you won it.
+        </p>
+        <div class="row">
+          <button class="primary" id="open">I had a bad game</button>
+          <span class="status" id="relay-status"></span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Past sessions</h2>
+        <p>Stored on this computer only. Nothing is uploaded.</p>
+        <div id="sessions"></div>
+      </div>
+
+      <div class="card">
+        <h2>Connection check</h2>
+        <p>
+          Whether Overwolf is actually feeding this app. Open League and click
+          around the client — the phase below should change as you do.
+        </p>
+        <div id="diagnostics"></div>
+        <div class="row">
+          <button class="ghost" id="simulate">Pretend I just lost a game</button>
+          <span class="status" id="simulate-status"></span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Settings</h2>
+        <p>Relay address. Change this only if you are running your own.</p>
+        <input type="text" id="api-base" spellcheck="false" />
+        <div class="row">
+          <button class="ghost" id="save-api">Save</button>
+          <button class="ghost" id="clear-history">Delete all history</button>
+          <span class="status" id="settings-status"></span>
+        </div>
+      </div>
+    </main>
+
+    <footer id="disclaimer">
+      Debrief GG is a peer-support companion, not therapy, counselling, or
+      mental health treatment. If you are in crisis, contact a local helpline —
+      findahelpline.com lists them by country.
+    </footer>
+
+    <script type="module" src="desktop.js"></script>
+  </body>
+</html>
